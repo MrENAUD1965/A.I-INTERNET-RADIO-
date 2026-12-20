@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">WaveScan</string>
+    <string name="nav_scanner">Tuner</string>
+    <string name="nav_local">Local</string>
+    <string name="nav_world">World</string>
+    <string name="nav_ai">AI Scan</string>
+    <string name="nav_presets">Saved</string>
+
+    <string name="status_on_air">ON AIR</string>
+    <string name="status_tuning">TUNING</string>
+    <string name="status_scanning">SCANNING</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="status_signal_lost">NO SIGNAL</string>
+
+    <string name="action_scan_next">Scan</string>
+    <string name="action_auto_scan">Auto Scan</string>
+    <string name="action_stop_scan">Stop</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_save_preset">Save station</string>
+    <string name="action_remove_preset">Remove saved station</string>
+    <string name="action_prev_station">Previous station</string>
+    <string name="action_next_station">Next station</string>
+    <string name="action_locate_me">Detect region</string>
+    <string name="action_clear_search">Clear search</string>
+
+    <string name="search_local_hint">Search local stations, genres, cities…</string>
+    <string name="search_world_hint">Search countries, cities, world stations…</string>
+    <string name="ai_prompt_hint">e.g. Late-night Tokyo jazz, calm rainy London indie, upbeat Lagos Afrobeats…</string>
+    <string name="ai_scan_button">Scan with AI</string>
+    <string name="ai_curator_title">AI Frequency Concierge</string>
+    <string name="ai_curator_subtitle">Describe a mood, city, era, or genre and scan live frequencies worldwide.</string>
+    <string name="ai_brief_title">Signal Insight</string>
+
+    <string name="presets_empty_title">No Saved Stations Yet</string>
+    <string name="presets_empty_subtitle">Tap the bookmark icon while scanning local, world, or AI channels to lock your favorite presets.</string>
+    <string name="recent_empty_title">No Recent Signals</string>
+    <string name="recent_empty_subtitle">Stations you tune into will appear here for instant one-tap recall.</string>
+    <string name="error_no_stations">No live stations matched this frequency scan. Try another genre or region.</string>
+    <string name="error_network">Unable to reach the radio directory. Check your connection and retry.</string>
+</resources>

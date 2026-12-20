@@ -1,0 +1,6 @@
+{
+  "name": "WaveScan",
+  "description": "AI-powered internet radio channel scanner for discovering and streaming local and worldwide live stations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
